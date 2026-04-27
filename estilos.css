@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: Arial;
+  background-color: #000033;
+  color: white;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* PORTADA */
+.portada {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 40vh;
+  text-align: center;
+  color: #A7C454;
+}
+
+/* INFO */
+.info {
+  display: flex;
+  justify-content: space-around;
+  padding: 30px;
+  background-color: #000066;
+}
+
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* EXPERIENCIAS */
+.experiencias {
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+  gap: 20px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #A7C454;
+  color: black;
+  padding: 20px;
+  width: 30%;
+}
+
+/* CTA */
+.cta {
+  text-align: center;
+  padding: 40px;
+}
+
+.boton {
+  background-color: #FF7612;
+  color: white;
+  padding: 15px 25px;
+  text-decoration: none;
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background-color: black;
+}
